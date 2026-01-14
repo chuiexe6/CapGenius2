@@ -1,5 +1,24 @@
 [ {
   "baseItem" : {
+    "id" : "_HT-eUPFYEfCHy5LdqgVmQA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_9GCUoPCcEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_9GCUoPCcEfCU2eb6nBNGpA - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
     "id" : "_QKNNUGZ8EeWm5YvsrIoYzQ",
     "version" : "0.1",
     "type" : "job"
@@ -24,5 +43,62 @@
     "id" : "GetRandomPhoneNum",
     "version" : "Latest",
     "type" : "routine"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_UrN3IPFWEfCHy5LdqgVmQA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_dJFvgPCfEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_dJFvgPCfEfCU2eb6nBNGpA - SUB_GRUPO_PRODUCTO",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_iEvnkPFXEfCHy5LdqgVmQA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ecOdQPCdEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ecOdQPCdEfCU2eb6nBNGpA - COLOR",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_nOB3APDSEfCbu733h9APUA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_53RPYPCYEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_53RPYPCYEfCU2eb6nBNGpA - PRODUCTO",
+    "version" : "Latest",
+    "type" : "schema"
   } ]
 } ]

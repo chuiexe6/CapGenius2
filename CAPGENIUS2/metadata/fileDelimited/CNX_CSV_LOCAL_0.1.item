@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_-22ncfCbEfCU2eb6nBNGpA" name="CNX_CSV_LOCAL" dataPackage="_-22ncvCbEfCU2eb6nBNGpA" Server="Localhost 127.0.0.1" FilePath="C:/talend/Genius2/ERP/BaseDeDatosERP/LOCAL.csv" Encoding="windows-1252" FieldSeparatorValue="&quot;|&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Custom UTF8"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_-22ncvCbEfCU2eb6nBNGpA" name="default" dataManager="_-22ncfCbEfCU2eb6nBNGpA">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_-22nc_CbEfCU2eb6nBNGpA" id="_17ufgPCbEfCU2eb6nBNGpA" comment="LOCAL" label="LOCAL">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_-22ndPCbEfCU2eb6nBNGpA" label="COD_LOCAL" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_-22ndfCbEfCU2eb6nBNGpA" label="LOCAL" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_-22ndvCbEfCU2eb6nBNGpA" label="COD_UBICACION" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

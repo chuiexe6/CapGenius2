@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_Vqid0fCgEfCU2eb6nBNGpA" name="CNX_CSV_UBICACION_GEOGRAFICA" dataPackage="_Vqid0vCgEfCU2eb6nBNGpA" Server="Localhost 127.0.0.1" FilePath="C:/talend/Genius2/ERP/BaseDeDatosERP/UBICACION_GEOGRAFICA.csv" Encoding="ISO-8859-15" FieldSeparatorValue="&quot;|&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FooterValue="0" FirstLineCaption="true" FieldSeparatorType="Custom UTF8"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_Vqid0vCgEfCU2eb6nBNGpA" name="default" dataManager="_Vqid0fCgEfCU2eb6nBNGpA">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_Vqid0_CgEfCU2eb6nBNGpA" id="_9kpb4PCfEfCU2eb6nBNGpA" comment="UBICACION_GEOGRAFICA" label="UBICACION_GEOGRAFICA">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Vqid1PCgEfCU2eb6nBNGpA" label="COD_UBICACION" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Vqid1fCgEfCU2eb6nBNGpA" label="UBICACION" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Vqid1vCgEfCU2eb6nBNGpA" label="COD_PADRE_UBICACION" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

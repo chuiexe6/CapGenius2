@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_ecOdQfCdEfCU2eb6nBNGpA" name="CNX_CSV_COLOR" dataPackage="_ecOdQvCdEfCU2eb6nBNGpA" Server="Localhost 127.0.0.1" FilePath="C:/talend/Genius2/ERP/BaseDeDatosERP/COLOR.csv" Encoding="windows-1252" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" FieldSeparatorType="Custom UTF8"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_ecOdQvCdEfCU2eb6nBNGpA" name="default" dataManager="_ecOdQfCdEfCU2eb6nBNGpA">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_ecOdQ_CdEfCU2eb6nBNGpA" id="_NxdwIPCdEfCU2eb6nBNGpA" comment="COLOR" label="COLOR">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ecOdRPCdEfCU2eb6nBNGpA" label="COD_COLOR" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_ecOdRfCdEfCU2eb6nBNGpA" label="COLOR" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
