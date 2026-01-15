@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore">
+  <TalendMetadata:DatabaseConnection xmi:id="_UHnV0PGNEfCPMskZM90Y-w" name="CNX_SSD_DWH" id="_UHR-oPGNEfCPMskZM90Y-w" label="CNX_SSD_DWH" dataPackage="_eyc8sPHhEfCTXvwfZkdMiw" DatabaseType="MySQL" DriverClass="com.mysql.cj.jdbc.Driver" URL="jdbc:mysql://23.108.55.228:3306/DWHDEV?noDatetimeStringSync=true&amp;enabledTLSProtocols=TLSv1.2,TLSv1.1,TLSv1" dbVersionString="MYSQL_8" Port="3306" Username="usr_acme" Password="enc:system.encryption.key.v1:Fk+EbiLfX/4t6R6jNrVveICbuvzkY7SJpnCOizk3C4XYDzI=" ServerName="23.108.55.228" DatasourceName="" FileFieldName="" SID="DWHDEV" SqlSynthax="" StringQuote="" NullChar="" DbmsId="mysql_id" ProductId="MYSQL" AdditionalParams="noDatetimeStringSync=true&amp;enabledTLSProtocols=TLSv1.2,TLSv1.1,TLSv1" StandardSQL="true" SQLMode="false" UiSchema="" supportNLS="false">
+    <taggedValue xmi:id="_UUTigfDTEfCbu733h9APUA" tag="Is Conn Need Reload" value="true"/>
+    <taggedValue xmi:id="_UUyqsPDTEfCbu733h9APUA" tag="package filter" value=""/>
+    <taggedValue xmi:id="_UU28IPDTEfCbu733h9APUA" tag="Status" value=""/>
+    <taggedValue xmi:id="_UU28IfDTEfCbu733h9APUA" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_UU28IvDTEfCbu733h9APUA" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_UU28I_DTEfCbu733h9APUA" tag="Description" value=""/>
+    <taggedValue xmi:id="_UU28JPDTEfCbu733h9APUA" tag="Author" value=""/>
+    <taggedValue xmi:id="_UU28JfDTEfCbu733h9APUA" tag="otherParameter"/>
+    <taggedValue xmi:id="_Ud6xgPDTEfCbu733h9APUA" tag="DB ProductName" value="MySQL"/>
+    <taggedValue xmi:id="_Ud7YkPDTEfCbu733h9APUA" tag="DB ProductVersion" value="5.7.32"/>
+    <taggedValue xmi:id="_Ud7YkfDTEfCbu733h9APUA" tag="DB IdentifierQuoteString" value="`"/>
+    <parameters xmi:id="_UUTigvDTEfCbu733h9APUA" key="CONN_PARA_KEY_USERNAME" value="usr_acme"/>
+    <parameters xmi:id="_UroB0PGNEfCPMskZM90Y-w" key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value=""/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_eyc8sPHhEfCTXvwfZkdMiw" name="DWHDEV" dataManager="_UHnV0PGNEfCPMskZM90Y-w"/>
+</xmi:XMI>

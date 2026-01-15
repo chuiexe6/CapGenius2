@@ -1,6 +1,82 @@
 [ {
   "baseItem" : {
-    "id" : "_HT-eUPFYEfCHy5LdqgVmQA",
+    "id" : "_1nTOgPHWEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_dJFvgPCfEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_dJFvgPCfEfCU2eb6nBNGpA - SUB_GRUPO_PRODUCTO",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_6UE_UPHZEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_i7gWYPHZEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_i7gWYPHZEfCPMskZM90Y-w - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_7IJkwPHSEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ecOdQPCdEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ecOdQPCdEfCU2eb6nBNGpA - COLOR",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_8CYi8PHTEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_MG1FMPCbEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_MG1FMPCbEfCU2eb6nBNGpA - DEVOLUCION",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_9GTMIPHVEfCPMskZM90Y-w",
     "version" : "0.1",
     "type" : "job"
   },
@@ -16,6 +92,93 @@
     "id" : "_9GCUoPCcEfCU2eb6nBNGpA - metadata",
     "version" : "Latest",
     "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_ArjYYPHSEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_HUa7kPCaEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_HUa7kPCaEfCU2eb6nBNGpA - CLIENTES",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_AwmvsPJPEfCTXvwfZkdMiw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "CAPGENIUS2:_CNDVAPJOEfCTXvwfZkdMiw",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_xruQsPJNEfCTXvwfZkdMiw",
+    "version" : "Latest",
+    "type" : "job"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_CNDVAPJOEfCTXvwfZkdMiw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "CAPGENIUS2:_PpQUEPJREfCTXvwfZkdMiw",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_NbKFQPHXEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_6xFIEPCfEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_6xFIEPCfEfCU2eb6nBNGpA - TELEFONO",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_PpQUEPJREfCTXvwfZkdMiw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "CAPGENIUS2:_k1wAEPHaEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_s-42UPIaEfCTXvwfZkdMiw",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
   } ]
 }, {
   "baseItem" : {
@@ -46,45 +209,7 @@
   } ]
 }, {
   "baseItem" : {
-    "id" : "_UrN3IPFWEfCHy5LdqgVmQA",
-    "version" : "0.1",
-    "type" : "job"
-  },
-  "relatedItems" : [ {
-    "id" : "__G9bAPDSEfCbu733h9APUA",
-    "version" : "Latest",
-    "type" : "property"
-  }, {
-    "id" : "_dJFvgPCfEfCU2eb6nBNGpA",
-    "version" : "Latest",
-    "type" : "property"
-  }, {
-    "id" : "_dJFvgPCfEfCU2eb6nBNGpA - SUB_GRUPO_PRODUCTO",
-    "version" : "Latest",
-    "type" : "schema"
-  } ]
-}, {
-  "baseItem" : {
-    "id" : "_iEvnkPFXEfCHy5LdqgVmQA",
-    "version" : "0.1",
-    "type" : "job"
-  },
-  "relatedItems" : [ {
-    "id" : "__G9bAPDSEfCbu733h9APUA",
-    "version" : "Latest",
-    "type" : "property"
-  }, {
-    "id" : "_ecOdQPCdEfCU2eb6nBNGpA",
-    "version" : "Latest",
-    "type" : "property"
-  }, {
-    "id" : "_ecOdQPCdEfCU2eb6nBNGpA - COLOR",
-    "version" : "Latest",
-    "type" : "schema"
-  } ]
-}, {
-  "baseItem" : {
-    "id" : "_nOB3APDSEfCbu733h9APUA",
+    "id" : "_SyLCsPHWEfCPMskZM90Y-w",
     "version" : "0.1",
     "type" : "job"
   },
@@ -100,5 +225,237 @@
     "id" : "_53RPYPCYEfCU2eb6nBNGpA - PRODUCTO",
     "version" : "Latest",
     "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_V-jUkPHVEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_-22ncPCbEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_-22ncPCbEfCU2eb6nBNGpA - LOCAL",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "__zBGgPHUEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_Su0loPGHEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_Su0loPGHEfCPMskZM90Y-w - GRUPO_PRODUCTO",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_jMqpwPHXEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_Vqid0PCgEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_Vqid0PCgEfCU2eb6nBNGpA - UBICACION_GEOGRAFICA",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_k1wAEPHaEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_53RPYPCYEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_9GCUoPCcEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_H_iDMPCcEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_Su0loPGHEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_UHR-oPGNEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_dJFvgPCfEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ecOdQPCdEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_53RPYPCYEfCU2eb6nBNGpA - PRODUCTO",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_9GCUoPCcEfCU2eb6nBNGpA - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_H_iDMPCcEfCU2eb6nBNGpA - MARCA",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_Su0loPGHEfCPMskZM90Y-w - GRUPO_PRODUCTO",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_dJFvgPCfEfCU2eb6nBNGpA - SUB_GRUPO_PRODUCTO",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_ecOdQPCdEfCU2eb6nBNGpA - COLOR",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_pJEosPHVEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_H_iDMPCcEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_H_iDMPCcEfCU2eb6nBNGpA - MARCA",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_s-42UPIaEfCTXvwfZkdMiw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_HUa7kPCaEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_UHR-oPGNEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_HUa7kPCaEfCU2eb6nBNGpA - CLIENTES",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_uDfwwPHUEfCPMskZM90Y-w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "__G9bAPDSEfCbu733h9APUA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_hJBsoPCbEfCU2eb6nBNGpA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_hJBsoPCbEfCU2eb6nBNGpA - FACTURA",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_xruQsPJNEfCTXvwfZkdMiw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "CAPGENIUS2:_1nTOgPHWEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_6UE_UPHZEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_7IJkwPHSEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_8CYi8PHTEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_9GTMIPHVEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_ArjYYPHSEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_NbKFQPHXEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_SyLCsPHWEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_V-jUkPHVEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:__zBGgPHUEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_jMqpwPHXEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_pJEosPHVEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
+  }, {
+    "id" : "CAPGENIUS2:_uDfwwPHUEfCPMskZM90Y-w",
+    "version" : "Latest",
+    "type" : "job"
   } ]
 } ]
